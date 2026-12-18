@@ -8,7 +8,7 @@ export function KeyMaker({ slug, endpoint }: { slug: string; endpoint: string })
     <div>
       <form action={action}>
         <input type="hidden" name="slug" value={slug} />
-        <button disabled={pending} className="rounded-md border border-line px-3 py-1.5 text-xs hover:border-accent hover:text-accent disabled:opacity-50">
+        <button disabled={pending} className="btn text-xs disabled:opacity-50">
           {pending ? "Creating…" : "New key"}
         </button>
       </form>
